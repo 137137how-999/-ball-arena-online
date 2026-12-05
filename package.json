@@ -1,0 +1,13 @@
+{
+  "name": "roblox-ball-battle-online",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ROBLOX BALL BATTLE V2 - browser physics arena with 2-4 player WebSocket rooms",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {}
+}
